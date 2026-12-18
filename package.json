@@ -1,0 +1,22 @@
+{
+  "name": "ajaia-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ajaia Docs — Lightweight collaborative rich-text document editor",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,green \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
+    "build": "npm --workspace=client run build && npm --workspace=server run build",
+    "start": "npm --workspace=server run start",
+    "test": "npm --workspace=server run test && npm --workspace=client run test"
+  },
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

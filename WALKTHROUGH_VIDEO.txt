@@ -1,0 +1,28 @@
+Walkthrough Video URL: [PASTE YOUR UNLISTED LOOM OR YOUTUBE URL HERE]
+
+---
+Suggested 3–5 Minute Walkthrough Script:
+
+1. Intro & Product Overview (0:00 - 0:45)
+   - Show the Sign-In page and 1-Click Demo Accounts (Alice, Bob, Carol).
+   - Sign in as Alice and highlight the Dashboard separation: "All", "Owned by me", and "Shared with me" badges.
+
+2. Document Creation, Rich-Text Editing & Persistence (0:45 - 1:45)
+   - Click "New Document", rename inline in the header.
+   - Demonstrate Headings (H1/H2), Bold, Italic, Underline, Bulleted & Numbered lists, and Blockquote.
+   - Show auto-save status ("Saved"), refresh the browser to prove SQLite persistence, and open Version History to save/restore a checkpoint.
+
+3. File Upload & Export Workflow (1:45 - 2:30)
+   - Click "Import File" on the dashboard and upload a .md or .docx file.
+   - Show that formatting (headings, bold, lists) turns into an editable rich document.
+   - Briefly show Export to Markdown / Print-to-PDF.
+
+4. Sharing & Role-Based Permissions (2:30 - 3:30)
+   - Click "Share", add Bob as Editor and Carol as Viewer (or open "Q1 Team Productivity Initiative").
+   - Use the top-right "Switch Demo Account" menu to switch to Carol (Viewer) -> show read-only banner & disabled toolbar.
+   - Switch to Bob (Editor) -> edit the document and save, showing collaboration & presence.
+
+5. Architecture, Tradeoffs & AI Workflow (3:30 - 4:30)
+   - Briefly mention TipTap + Express + node:sqlite + sanitize-html/marked/mammoth.
+   - Highlight deliberate scope cuts (debounced save + non-destructive remote update banner vs full CRDTs).
+   - Mention how AI accelerated scaffolding/tests and what you manually fixed (React 19 peer deps, node:sqlite zero-native build, dynamic secure cookie handling, non-destructive sync).
