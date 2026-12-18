@@ -4,7 +4,7 @@
   "private": true,
   "description": "Ajaia Docs — Lightweight collaborative rich-text document editor",
   "engines": {
-    "node": ">=22.5.0"
+    "node": ">=22.5.0 <23.0.0"
   },
   "scripts": {
     "dev": "concurrently -n API,WEB -c blue,green \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
