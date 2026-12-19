@@ -21,6 +21,9 @@ A lightweight, Google Docs–inspired collaborative document editor built for th
   - SQLite (`node:sqlite` in WAL mode) persists users, documents, sanitized rich HTML, sharing permissions, and version snapshots across refreshes and restarts.
   - Built-in **Version History** drawer allows saving named checkpoints and restoring earlier versions.
   - Lightweight presence heartbeat (`POST /api/docs/:id/presence`) displays active collaborators and notifies editors when someone else saves newer changes.
+- **Workspace UX & Dark Mode**
+  - Persistent **Light / Dark mode** toggle (`localStorage` + system preference fallback) with dedicated dark ProseMirror canvas styling and clean light-paper Print/PDF overrides.
+  - **Quick-Start Templates** (*Blank Document*, *Meeting Notes*, *Project Spec*), **List / Grid** view switcher, and non-intrusive **Toast notifications** for saves, shares, imports, and restores.
 
 ---
 

@@ -5,7 +5,7 @@
 - **Source Code:**
   - `server/` — Express + TypeScript API, `node:sqlite` persistence (`server/src/db.ts`), authentication (`server/src/auth.ts`), sanitization & export (`server/src/sanitize.ts`), file import parser (`server/src/fileImport.ts`), access control & versioning (`server/src/docService.ts`), and API integration tests (`server/src/app.test.ts`).
   - `client/` — React 19 + TypeScript + Tailwind CSS v4 + TipTap rich-text editor (`client/src/components/EditorPage.tsx`, `RichTextToolbar.tsx`), workspace dashboard (`DashboardPage.tsx`), sharing modal (`ShareModal.tsx`), import modal (`ImportModal.tsx`), version history drawer (`VersionHistoryDrawer.tsx`), and component tests (`DashboardPage.test.tsx`).
-  - `Dockerfile`, `render.yaml`, `.node-version` — Ready-to-deploy production configuration.
+  - `Dockerfile`, `render.yaml` — Ready-to-deploy production configuration.
 - **Documentation:**
   - `README.md` — Local setup, supported file types, seeded credentials, tests, and deployment instructions.
   - `ARCHITECTURE.md` — System design, data model, prioritization, and engineering tradeoffs.
@@ -15,12 +15,13 @@
 
 ---
 
-## Live Deployment & Walkthrough Video
+## Live Deployment, GitHub & Walkthrough Video
 
-- **Live Deployment URL:** `[Add your deployed Render/Railway/Fly URL here after deploying with render.yaml or Dockerfile]`
+- **GitHub Repository:** `https://github.com/AkavarapuTejadutt/ajaia-docs`
+- **Live Deployment URL:** `https://ajaia-docs-qr99.onrender.com` *(deployed via Render Blueprint `render.yaml`)*
 - **Walkthrough Video URL:** See `WALKTHROUGH_VIDEO.txt`
 
-> **Note:** Local build (`npm run build`), all 7 automated tests (`npm test`), and a compiled production server smoke test (`server/dist/index.js`) were executed and verified in this workspace. Deploying to a public cloud account and recording the 3–5 minute walkthrough video require your personal hosting & screen-recording accounts.
+> **Note:** Local build (`npm run build`), all 7 automated tests (`npm test`), and a compiled production server smoke test (`server/dist/index.js`) were executed and verified in this workspace. Please paste your unlisted Loom/YouTube link into `WALKTHROUGH_VIDEO.txt` after recording.
 
 ---
 
@@ -45,12 +46,13 @@ You can also switch between Alice, Bob, and Carol anytime via the **Switch Demo 
 - Exporting documents to Markdown (`.md`), HTML (`.html`), or Print / Save as PDF.
 - Owner / Editor / Viewer sharing model with email invitations, quick-pick teammate chips, role updates, revocation, and distinct **Owned by me** vs **Shared with me** dashboard views.
 - Version history snapshots with one-click restore, plus active collaborator presence indicators.
+- Persistent Light / Dark mode, Quick-Start Templates, List/Grid dashboard toggle, and Toast feedback.
 - 5 backend Supertest integration tests and 2 frontend React Testing Library tests.
 
 ### What Is Incomplete / Intentionally Deprioritized
 - **Real-time character-by-character CRDT co-editing:** Intentionally replaced with debounced auto-save + presence heartbeats + non-destructive remote-update reload banner to avoid cursor-jump and merge bugs within the timebox.
 - **Inline comments / suggestion track-changes:** Deprioritized in favor of rock-solid core editing, file import/export, and version history.
-- **Public hosting URL & recorded video:** Ready for one-click deployment (`render.yaml` / `Dockerfile`) and recording (`WALKTHROUGH_VIDEO.txt` script).
+- **Recorded walkthrough video:** Ready to record using the 3–5 minute outline in `WALKTHROUGH_VIDEO.txt`.
 
 ### What I Would Build Next (With Another 2–4 Hours)
 1. **Yjs + WebSocket CRDT Sync:** Real-time multi-cursor editing over `ws` with SQLite persistence of Yjs updates so two editors can type simultaneously in the same paragraph.
