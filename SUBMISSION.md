@@ -19,7 +19,7 @@
 
 - **GitHub Repository:** `https://github.com/AkavarapuTejadutt/ajaia-docs`
 - **Live Deployment URL:** `https://ajaia-docs-qr99.onrender.com` *(deployed via Render Blueprint `render.yaml`)*
-- **Walkthrough Video URL:** See `WALKTHROUGH_VIDEO.txt`
+- **Walkthrough Video URL:** See `[WALKTHROUGH_VIDEO.txt](https://www.loom.com/share/a1b08c6444d74ee99b07034a923a4397)`
 
 > **Note:** Local build (`npm run build`), all 7 automated tests (`npm test`), and a compiled production server smoke test (`server/dist/index.js`) were executed and verified in this workspace. Please paste your unlisted Loom/YouTube link into `WALKTHROUGH_VIDEO.txt` after recording.
 
