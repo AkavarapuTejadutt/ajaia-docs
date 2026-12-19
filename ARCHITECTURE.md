@@ -17,6 +17,7 @@ Given the 4–6 hour timebox, I prioritized **depth and reliability across the c
 ┌──────────────────────────────────────────────────────────┐
 │                 React + Vite SPA (client/)               │
 │  AuthPage · DashboardPage · EditorPage (TipTap)          │
+│  ThemeProvider · ToastProvider · Quick-Start Templates   │
 │  ShareModal · ImportModal · VersionHistoryDrawer         │
 └───────────────────────────┬──────────────────────────────┘
                             │ Cookie-authenticated JSON/Multipart API
